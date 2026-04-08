@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JG Restoration — Thank You</title>
+  <!-- Zapier webhook pixel — fires on page load, not on email open -->
+  <img src="https://hooks.zapier.com/hooks/catch/12653197/u7m6jwm/?customer={{CUSTOMER}}&phone={{PHONE}}&email={{EMAIL}}&type={{TYPE}}&address={{ADDRESS}}&pm={{PM}}&albi={{ALBI_URL}}" width="1" height="1" style="position:absolute;opacity:0;" alt="">
+  <!-- Redirect to Google Sites confirmation page after 1 second -->
+  <meta http-equiv="refresh" content="1;url=https://sites.google.com/jg-restoration.com/jg-restoration-response/rebuild-no">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, Helvetica, Arial, sans-serif;
+      background-color: #0d2d5e;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 40px 32px;
+      max-width: 360px;
+      width: 90%;
+    }
+    .icon {
+      width: 56px;
+      height: 56px;
+      background: #0d2d5e;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 26px;
+      color: white;
+    }
+    h1 {
+      font-size: 22px;
+      color: #0d2d5e;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.6;
+    }
+    .spinner {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #e8e8e4;
+      border-top-color: #e85d04;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin: 16px auto 0;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+  <script>
+    window.onload = function() {
+      setTimeout(function() {
+        window.location.href = 'https://sites.google.com/jg-restoration.com/jg-restoration-response/rebuild-no';
+      }, 1200);
+    };
+  </script>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">&#128075;</div>
+    <h1>Got it — no problem.</h1>
+    <p>Taking you to your confirmation page...</p>
+    <div class="spinner"></div>
+  </div>
+</body>
+</html>
