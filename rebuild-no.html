@@ -4,10 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JG Restoration — Thank You</title>
-  <!-- Zapier webhook pixel — fires on page load, not on email open -->
-  <img src="https://hooks.zapier.com/hooks/catch/12653197/u7m6jwm/?customer={{CUSTOMER}}&phone={{PHONE}}&email={{EMAIL}}&type={{TYPE}}&address={{ADDRESS}}&pm={{PM}}&albi={{ALBI_URL}}" width="1" height="1" style="position:absolute;opacity:0;" alt="">
-  <!-- Redirect to Google Sites confirmation page after 1 second -->
-  <meta http-equiv="refresh" content="1;url=https://sites.google.com/jg-restoration.com/jg-restoration-response/rebuild-no">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -37,21 +33,12 @@
       margin: 0 auto 16px;
       font-size: 26px;
       color: white;
+      line-height: 56px;
     }
-    h1 {
-      font-size: 22px;
-      color: #0d2d5e;
-      margin-bottom: 8px;
-      font-weight: 700;
-    }
-    p {
-      font-size: 14px;
-      color: #666;
-      line-height: 1.6;
-    }
+    h1 { font-size: 22px; color: #0d2d5e; margin-bottom: 8px; font-weight: 700; }
+    p { font-size: 14px; color: #666; line-height: 1.6; }
     .spinner {
-      width: 20px;
-      height: 20px;
+      width: 20px; height: 20px;
       border: 2px solid #e8e8e4;
       border-top-color: #e85d04;
       border-radius: 50%;
@@ -62,17 +49,25 @@
   </style>
   <script>
     window.onload = function() {
+      // Read all URL parameters passed from the email button
+      var params = window.location.search;
+
+      // Fire Zapier webhook with all job data parameters
+      var pixel = new Image();
+      pixel.src = 'https://hooks.zapier.com/hooks/catch/12653197/u7m6jwm/' + params;
+
+      // Redirect to Google Sites confirmation page after 1.5 seconds
       setTimeout(function() {
         window.location.href = 'https://sites.google.com/jg-restoration.com/jg-restoration-response/rebuild-no';
-      }, 1200);
+      }, 1500);
     };
   </script>
 </head>
 <body>
   <div class="card">
     <div class="icon">&#128075;</div>
-    <h1>Got it — no problem.</h1>
-    <p>Taking you to your confirmation page...</p>
+    <h1>No problem at all.</h1>
+    <p>We appreciate you letting us know.</p>
     <div class="spinner"></div>
   </div>
 </body>
